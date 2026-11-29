@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-11-28T06:05:12.878735+00:00",
+  "updated_at": "2026-11-29T06:05:26.993762+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 29 listopada (niedziela)",
+      "url": "https://zawodtyper.pl/typy-dnia-29-listopada-niedziela/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 28 listopada (sobota)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 19 listopada (czwartek)",
-      "url": "https://zawodtyper.pl/typy-dnia-19-listopada-czwartek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -81,21 +81,23 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
+      "title": "Arsenal - Manchester City Typy Dziś 17:30",
+      "url": "https://zawodtyper.pl/arsenal-manchester-city-typy-5/",
+      "published": "",
+      "selections": [
+        "Powyżej 2,5 gola z kursem 1.69 na Betclic"
+      ]
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
       "title": "Sunderland - Jagiellonia Białystok Typy Zakończono",
       "url": "https://zawodtyper.pl/sunderland-jagiellonia-bialystok-typy/",
-      "published": "",
-      "selections": []
+      "published": ""
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "PSG - AS Roma Typy Zakończono",
       "url": "https://zawodtyper.pl/psg-as-roma-typy/",
-      "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "FC Barcelona - Villarreal Typy Zakończono",
-      "url": "https://zawodtyper.pl/fc-barcelona-villarreal-typy-3/",
       "published": ""
     }
   ],
