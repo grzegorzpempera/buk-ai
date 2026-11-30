@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-11-29T06:05:26.993762+00:00",
+  "updated_at": "2026-11-30T06:25:00.606837+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 30 listopada (poniedziałek)",
+      "url": "https://zawodtyper.pl/typy-dnia-30-listopada-poniedzialek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 29 listopada (niedziela)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 20 listopada (piątek)",
-      "url": "https://zawodtyper.pl/typy-dnia-20-listopada-piatek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -81,7 +81,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Arsenal - Manchester City Typy Dziś 17:30",
+      "title": "Arsenal - Manchester City Typy Zakończono",
       "url": "https://zawodtyper.pl/arsenal-manchester-city-typy-5/",
       "published": "",
       "selections": [
