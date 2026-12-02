@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-01T07:26:07.853941+00:00",
+  "updated_at": "2026-12-02T07:26:49.462647+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 2 grudnia (środa)",
+      "url": "https://zawodtyper.pl/typy-dnia-2-grudnia-sroda/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 1 grudnia (wtorek)",
@@ -59,25 +66,20 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 23 listopada (poniedziałek)",
-      "url": "https://zawodtyper.pl/typy-dnia-23-listopada-poniedzialek/",
-      "published": "",
-      "selections": []
-    },
-    {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 22 listopada (niedziela)",
-      "url": "https://zawodtyper.pl/typy-dnia-22-listopada-niedziela/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
       "published": "",
       "selections": []
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "FC Barcelona - Atletico Madryt Typy Dziś 21:30",
+      "url": "https://zawodtyper.pl/fc-barcelona-atletico-madryt-typy-6/",
+      "published": "",
+      "selections": [
+        "Obie drużyny Powyżej 1,5 kartki z kursem 1.83 na Superbet"
+      ]
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
@@ -93,22 +95,16 @@
       "title": "Sunderland - Jagiellonia Białystok Typy Zakończono",
       "url": "https://zawodtyper.pl/sunderland-jagiellonia-bialystok-typy/",
       "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "PSG - AS Roma Typy Zakończono",
-      "url": "https://zawodtyper.pl/psg-as-roma-typy/",
-      "published": ""
     }
   ],
   "diagnostics": [
     {
       "source": "Zawód Typer — Typy Dnia",
-      "status": "Pobrano stronę; znaleziono 20 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 18 odnośników do materiałów"
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 6 odnośników do materiałów"
     }
   ]
 }
