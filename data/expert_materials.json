@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-03T07:33:14.112812+00:00",
+  "updated_at": "2026-12-04T06:08:50.079815+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 4 grudnia (piątek)",
+      "url": "https://zawodtyper.pl/typy-dnia-4-grudnia-piatek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 3 grudnia (czwartek)",
@@ -59,13 +66,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 25 listopada (środa)",
-      "url": "https://zawodtyper.pl/typy-dnia-25-listopada-sroda/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -95,6 +95,12 @@
       "title": "Sunderland - Jagiellonia Białystok Typy Zakończono",
       "url": "https://zawodtyper.pl/sunderland-jagiellonia-bialystok-typy/",
       "published": ""
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Typy na Balboa vs Heavy Heart - Gromda 27",
+      "url": "https://zawodtyper.pl/typy-na-balboa-vs-heavy-heart-gromda-27/",
+      "published": ""
     }
   ],
   "diagnostics": [
@@ -104,7 +110,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 6 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
     }
   ]
 }
