@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-04T06:08:50.079815+00:00",
+  "updated_at": "2026-12-05T06:07:02.619464+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 5 grudnia (sobota)",
+      "url": "https://zawodtyper.pl/typy-dnia-5-grudnia-sobota/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 4 grudnia (piątek)",
@@ -59,16 +66,16 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 26 listopada (czwartek)",
-      "url": "https://zawodtyper.pl/typy-dnia-26-listopada-czwartek/",
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Typy Dnia - największa społeczność Typerów w Polsce",
+      "url": "https://zawodtyper.pl/typy-dnia/",
       "published": "",
       "selections": []
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Typy Dnia - największa społeczność Typerów w Polsce",
-      "url": "https://zawodtyper.pl/typy-dnia/",
+      "title": "Chelsea - Liverpool Typy Dziś 13:30",
+      "url": "https://zawodtyper.pl/chelsea-liverpool-typy-3/",
       "published": "",
       "selections": []
     },
@@ -85,15 +92,12 @@
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Arsenal - Manchester City Typy Zakończono",
       "url": "https://zawodtyper.pl/arsenal-manchester-city-typy-5/",
-      "published": "",
-      "selections": [
-        "Powyżej 2,5 gola z kursem 1.69 na Betclic"
-      ]
+      "published": ""
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Sunderland - Jagiellonia Białystok Typy Zakończono",
-      "url": "https://zawodtyper.pl/sunderland-jagiellonia-bialystok-typy/",
+      "title": "Michał Cieślak vs David Benavidez: typy, kursy i analiza walki",
+      "url": "https://zawodtyper.pl/michal-cieslak-vs-david-benavidez-typy-kursy-i-analiza-walki/",
       "published": ""
     },
     {
@@ -110,7 +114,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 8 odnośników do materiałów"
     }
   ]
 }
