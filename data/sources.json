@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T06:06:46.667036+00:00",
+  "checked_at": "2026-12-06T06:04:10.510549+00:00",
   "note": "Test dostępności stron, nie pobieranie typów ani kursów",
   "sources": [
     {
@@ -17,8 +17,8 @@
     {
       "name": "ESPN — NBA",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
-      "status": "dostępne",
-      "http_code": 200
+      "status": "HTTP 403",
+      "http_code": 403
     },
     {
       "name": "NHL — terminarz",

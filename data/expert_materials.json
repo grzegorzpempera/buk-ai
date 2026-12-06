@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-05T06:07:02.619464+00:00",
+  "updated_at": "2026-12-06T06:04:29.915045+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 6 grudnia (niedziela)",
+      "url": "https://zawodtyper.pl/typy-dnia-6-grudnia-niedziela/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 5 grudnia (sobota)",
@@ -59,13 +66,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 27 listopada (piątek)",
-      "url": "https://zawodtyper.pl/typy-dnia-27-listopada-piatek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -74,7 +74,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Chelsea - Liverpool Typy Dziś 13:30",
+      "title": "Chelsea - Liverpool Typy Zakończono",
       "url": "https://zawodtyper.pl/chelsea-liverpool-typy-3/",
       "published": "",
       "selections": []
@@ -98,12 +98,6 @@
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Michał Cieślak vs David Benavidez: typy, kursy i analiza walki",
       "url": "https://zawodtyper.pl/michal-cieslak-vs-david-benavidez-typy-kursy-i-analiza-walki/",
-      "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "Typy na Balboa vs Heavy Heart - Gromda 27",
-      "url": "https://zawodtyper.pl/typy-na-balboa-vs-heavy-heart-gromda-27/",
       "published": ""
     }
   ],
