@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-07T06:23:14.883880+00:00",
+  "updated_at": "2026-12-08T06:09:15.510786+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 8 grudnia (wtorek)",
+      "url": "https://zawodtyper.pl/typy-dnia-8-grudnia-wtorek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 7 grudnia (poniedziałek)",
@@ -59,16 +66,16 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 29 listopada (niedziela)",
-      "url": "https://zawodtyper.pl/typy-dnia-29-listopada-niedziela/",
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Typy Dnia - największa społeczność Typerów w Polsce",
+      "url": "https://zawodtyper.pl/typy-dnia/",
       "published": "",
       "selections": []
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Typy Dnia - największa społeczność Typerów w Polsce",
-      "url": "https://zawodtyper.pl/typy-dnia/",
+      "title": "FC Barcelona - Manchester City Typy Dziś 21:00",
+      "url": "https://zawodtyper.pl/fc-barcelona-manchester-city-typy/",
       "published": "",
       "selections": []
     },
@@ -83,21 +90,6 @@
       "source": "Zawód Typer — Typy redaktorów",
       "title": "FC Barcelona - Atletico Madryt Typy Zakończono",
       "url": "https://zawodtyper.pl/fc-barcelona-atletico-madryt-typy-6/",
-      "published": "",
-      "selections": [
-        "Obie drużyny Powyżej 1,5 kartki z kursem 1.83 na Superbet"
-      ]
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "Arsenal - Manchester City Typy Zakończono",
-      "url": "https://zawodtyper.pl/arsenal-manchester-city-typy-5/",
-      "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "Michał Cieślak vs David Benavidez: typy, kursy i analiza walki",
-      "url": "https://zawodtyper.pl/michal-cieslak-vs-david-benavidez-typy-kursy-i-analiza-walki/",
       "published": ""
     }
   ],
@@ -108,7 +100,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 8 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
     }
   ]
 }
