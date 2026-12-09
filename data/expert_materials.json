@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-08T06:09:15.510786+00:00",
+  "updated_at": "2026-12-09T06:49:42.063630+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 9 grudnia (środa)",
+      "url": "https://zawodtyper.pl/typy-dnia-9-grudnia-sroda/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 8 grudnia (wtorek)",
@@ -59,13 +66,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 30 listopada (poniedziałek)",
-      "url": "https://zawodtyper.pl/typy-dnia-30-listopada-poniedzialek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -74,7 +74,16 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "FC Barcelona - Manchester City Typy Dziś 21:00",
+      "title": "Arsenal - Real Madryt Typy Dziś 21:00",
+      "url": "https://zawodtyper.pl/arsenal-real-madryt-typy-2/",
+      "published": "",
+      "selections": [
+        "Powyżej 8,5 rzutów rożnych z kursem 1.55 na Fortunie"
+      ]
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "FC Barcelona - Manchester City Typy Zakończono",
       "url": "https://zawodtyper.pl/fc-barcelona-manchester-city-typy/",
       "published": "",
       "selections": []
@@ -83,13 +92,6 @@
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Chelsea - Liverpool Typy Zakończono",
       "url": "https://zawodtyper.pl/chelsea-liverpool-typy-3/",
-      "published": "",
-      "selections": []
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "FC Barcelona - Atletico Madryt Typy Zakończono",
-      "url": "https://zawodtyper.pl/fc-barcelona-atletico-madryt-typy-6/",
       "published": ""
     }
   ],
