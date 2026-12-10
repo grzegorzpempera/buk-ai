@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-09T06:49:42.063630+00:00",
+  "updated_at": "2026-12-10T06:54:36.572240+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 10 grudnia (czwartek)",
+      "url": "https://zawodtyper.pl/typy-dnia-10-grudnia-czwartek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 9 grudnia (środa)",
@@ -59,13 +66,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 1 grudnia (wtorek)",
-      "url": "https://zawodtyper.pl/typy-dnia-1-grudnia-wtorek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -74,7 +74,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Arsenal - Real Madryt Typy Dziś 21:00",
+      "title": "Arsenal - Real Madryt Typy Zakończono",
       "url": "https://zawodtyper.pl/arsenal-real-madryt-typy-2/",
       "published": "",
       "selections": [
