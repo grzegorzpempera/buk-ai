@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-11T06:45:40.211755+00:00",
+  "updated_at": "2026-12-12T06:37:27.929821+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 12 grudnia (sobota)",
+      "url": "https://zawodtyper.pl/typy-dnia-12-grudnia-sobota/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 11 grudnia (piątek)",
@@ -59,16 +66,16 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 3 grudnia (czwartek)",
-      "url": "https://zawodtyper.pl/typy-dnia-3-grudnia-czwartek/",
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Typy Dnia - największa społeczność Typerów w Polsce",
+      "url": "https://zawodtyper.pl/typy-dnia/",
       "published": "",
       "selections": []
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Typy Dnia - największa społeczność Typerów w Polsce",
-      "url": "https://zawodtyper.pl/typy-dnia/",
+      "title": "Manchester City - Chelsea Typy Dziś 18:30",
+      "url": "https://zawodtyper.pl/manchester-city-chelsea-typy-3/",
       "published": "",
       "selections": []
     },
@@ -85,13 +92,12 @@
       "source": "Zawód Typer — Typy redaktorów",
       "title": "FC Barcelona - Manchester City Typy Zakończono",
       "url": "https://zawodtyper.pl/fc-barcelona-manchester-city-typy/",
-      "published": "",
-      "selections": []
+      "published": ""
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Chelsea - Liverpool Typy Zakończono",
-      "url": "https://zawodtyper.pl/chelsea-liverpool-typy-3/",
+      "title": "Anthony Joshua vs Tyson Fury: typy, kursy i analiza walki",
+      "url": "https://zawodtyper.pl/anthony-joshua-vs-tyson-fury-typy-kursy-i-analiza-walki/",
       "published": ""
     }
   ],
@@ -102,7 +108,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 8 odnośników do materiałów"
     }
   ]
 }
