@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-12T06:37:27.929821+00:00",
+  "updated_at": "2026-12-13T07:10:07.764001+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 13 grudnia (niedziela)",
+      "url": "https://zawodtyper.pl/typy-dnia-13-grudnia-niedziela/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 12 grudnia (sobota)",
@@ -74,41 +81,34 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Manchester City - Chelsea Typy Dziś 18:30",
-      "url": "https://zawodtyper.pl/manchester-city-chelsea-typy-3/",
+      "title": "Lazio Rzym - AS Roma Typy Dziś 12:30",
+      "url": "https://zawodtyper.pl/lazio-rzym-as-roma-typy/",
       "published": "",
-      "selections": []
+      "selections": [
+        "Czerwona kartka/Tak z kursem 2.75 na STS"
+      ]
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Manchester City - Chelsea Typy Zakończono",
+      "url": "https://zawodtyper.pl/manchester-city-chelsea-typy-3/",
+      "published": ""
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Arsenal - Real Madryt Typy Zakończono",
       "url": "https://zawodtyper.pl/arsenal-real-madryt-typy-2/",
-      "published": "",
-      "selections": [
-        "Powyżej 8,5 rzutów rożnych z kursem 1.55 na Fortunie"
-      ]
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "FC Barcelona - Manchester City Typy Zakończono",
-      "url": "https://zawodtyper.pl/fc-barcelona-manchester-city-typy/",
-      "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "Anthony Joshua vs Tyson Fury: typy, kursy i analiza walki",
-      "url": "https://zawodtyper.pl/anthony-joshua-vs-tyson-fury-typy-kursy-i-analiza-walki/",
       "published": ""
     }
   ],
   "diagnostics": [
     {
       "source": "Zawód Typer — Typy Dnia",
-      "status": "Pobrano stronę; znaleziono 18 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 20 odnośników do materiałów"
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 8 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
     }
   ]
 }
