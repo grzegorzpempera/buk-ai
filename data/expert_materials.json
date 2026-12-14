@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-13T07:10:07.764001+00:00",
+  "updated_at": "2026-12-14T07:10:11.632442+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 14 grudnia (poniedziałek)",
+      "url": "https://zawodtyper.pl/typy-dnia-14-grudnia-poniedzialek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 13 grudnia (niedziela)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 4 grudnia (piątek)",
-      "url": "https://zawodtyper.pl/typy-dnia-4-grudnia-piatek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -81,7 +81,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Lazio Rzym - AS Roma Typy Dziś 12:30",
+      "title": "Lazio Rzym - AS Roma Typy Zakończono",
       "url": "https://zawodtyper.pl/lazio-rzym-as-roma-typy/",
       "published": "",
       "selections": [
