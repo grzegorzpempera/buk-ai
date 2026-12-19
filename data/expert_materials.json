@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-18T05:49:08.369234+00:00",
+  "updated_at": "2026-12-19T05:42:36.938250+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 19 grudnia (sobota)",
+      "url": "https://zawodtyper.pl/typy-dnia-19-grudnia-sobota/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 18 grudnia (piątek)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 9 grudnia (środa)",
-      "url": "https://zawodtyper.pl/typy-dnia-9-grudnia-sroda/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -81,23 +81,23 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Lazio Rzym - AS Roma Typy Zakończono",
-      "url": "https://zawodtyper.pl/lazio-rzym-as-roma-typy/",
+      "title": "FC Barcelona - Real Sociedad Typy Dziś 21:00",
+      "url": "https://zawodtyper.pl/fc-barcelona-real-sociedad-typy-5/",
       "published": "",
       "selections": [
-        "Czerwona kartka/Tak z kursem 2.75 na STS"
+        "Obie drużyny strzelą gola z kursem 1.57 na Lebull"
       ]
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Lazio Rzym - AS Roma Typy Zakończono",
+      "url": "https://zawodtyper.pl/lazio-rzym-as-roma-typy/",
+      "published": ""
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Manchester City - Chelsea Typy Zakończono",
       "url": "https://zawodtyper.pl/manchester-city-chelsea-typy-3/",
-      "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "Arsenal - Real Madryt Typy Zakończono",
-      "url": "https://zawodtyper.pl/arsenal-real-madryt-typy-2/",
       "published": ""
     }
   ],
