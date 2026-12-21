@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-20T05:42:29.867838+00:00",
+  "updated_at": "2026-12-21T06:02:59.975916+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 21 grudnia (poniedziałek)",
+      "url": "https://zawodtyper.pl/typy-dnia-21-grudnia-poniedzialek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 20 grudnia (niedziela)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 11 grudnia (piątek)",
-      "url": "https://zawodtyper.pl/typy-dnia-11-grudnia-piatek/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -81,7 +81,7 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Arsenal - Manchester United Typy Dziś 17:30",
+      "title": "Arsenal - Manchester United Typy Zakończono",
       "url": "https://zawodtyper.pl/arsenal-manchester-united-typy-3/",
       "published": "",
       "selections": []

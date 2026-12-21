@@ -1,14 +1,14 @@
 {
   "source": "Live Tennis API",
   "status": "ok",
-  "generated_at": "2026-12-20T05:41:16.327792+00:00",
+  "generated_at": "2026-12-21T06:01:55.908470+00:00",
   "events": [
     {
-      "id": "tennis-live-58036",
+      "id": "tennis-live-41813",
       "sport": "Tenis",
-      "league": "M15 Antalya 12",
-      "event": "F. C. Jianu — I. Miletich",
-      "time": "2026-12-20T08:00:00+00:00",
+      "league": "Six Kings Slam",
+      "event": "A. Zverev — T. Fritz",
+      "time": "2026-12-27T17:00:00+00:00",
       "home_rate": null,
       "away_rate": null,
       "source": "Live Tennis API",
@@ -16,143 +16,11 @@
       "note": "Terminarz bez prognozy wyniku i kursu."
     },
     {
-      "id": "tennis-live-58039",
+      "id": "tennis-live-41814",
       "sport": "Tenis",
-      "league": "W15 Antalya 12",
-      "event": "M. S. Popa — O. Babel",
-      "time": "2026-12-20T08:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58024",
-      "sport": "Tenis",
-      "league": "M25 Monastir 9",
-      "event": "L. Carboni — C. Bouchelaghem",
-      "time": "2026-12-20T09:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58032",
-      "sport": "Tenis",
-      "league": "Guanzate (Italy)",
-      "event": "S. Gulin — G. Tabacco",
-      "time": "2026-12-20T10:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58046",
-      "sport": "Tenis",
-      "league": "World Tennis League Teams",
-      "event": "Kites — Eagles",
-      "time": "2026-12-20T12:30:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58040",
-      "sport": "Tenis",
-      "league": "W15 Mogi Das Cruzes 2 (Brazil)",
-      "event": "S. A. Larraya Guidi — J. Estevez",
-      "time": "2026-12-20T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-57992",
-      "sport": "Tenis",
-      "league": "Limoges",
-      "event": "Kucmova/ Laboutkova — Brooks/ Salden",
-      "time": "2026-12-20T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58038",
-      "sport": "Tenis",
-      "league": "M25 Punta Cana 3 (Dominican Republic)",
-      "event": "I. Gakhov — A. Weis",
-      "time": "2026-12-20T13:30:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58042",
-      "sport": "Tenis",
-      "league": "W50 Punta Cana 3 (Dominican Republic)",
-      "event": "K. Efremova — S. Johnson",
-      "time": "2026-12-20T13:30:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58037",
-      "sport": "Tenis",
-      "league": "M15 Santiago 2",
-      "event": "J. Gschwendtner — B. Malla",
-      "time": "2026-12-20T14:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58041",
-      "sport": "Tenis",
-      "league": "W35 Lima (Peru)",
-      "event": "A. S. Sanchez — G. Ce",
-      "time": "2026-12-20T15:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58033",
-      "sport": "Tenis",
-      "league": "La Paz 2 (Bolivia) - Qualification",
-      "event": "M. Alves — J. P. Ficovich",
-      "time": "2026-12-20T16:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58035",
-      "sport": "Tenis",
-      "league": "M25 Lima",
-      "event": "N. Lopez — V. A. Darderi",
-      "time": "2026-12-20T16:30:00+00:00",
+      "league": "Six Kings Slam",
+      "event": "L. Tien — A. De Minaur",
+      "time": "2026-12-27T17:00:00+00:00",
       "home_rate": null,
       "away_rate": null,
       "source": "Live Tennis API",
@@ -160,15 +28,14 @@
       "note": "Terminarz bez prognozy wyniku i kursu."
     }
   ],
-  "detail": "API: 33 rekordów; poprawne mecze: 13.",
+  "detail": "API: 15 rekordów; poprawne mecze: 2.",
   "diagnostics": {
     "key_configured": true,
-    "api_records": 33,
+    "api_records": 15,
     "rejected": {
-      "nie_nadchodzacy_status": 5,
-      "poza_zakresem_7_dni": 15
+      "poza_zakresem_7_dni": 13
     },
     "http_status": 200,
-    "meta_count": 33
+    "meta_count": 15
   }
 }
