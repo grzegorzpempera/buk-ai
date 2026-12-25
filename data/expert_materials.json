@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-24T12:23:13.007745+00:00",
+  "updated_at": "2026-12-25T12:09:30.466152+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 25 grudnia (piątek)",
+      "url": "https://zawodtyper.pl/typy-dnia-25-grudnia-piatek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 24 grudnia (czwartek)",
@@ -62,13 +69,6 @@
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 16 grudnia (środa)",
       "url": "https://zawodtyper.pl/typy-dnia-16-grudnia-sroda/",
-      "published": "",
-      "selections": []
-    },
-    {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 15 grudnia (wtorek)",
-      "url": "https://zawodtyper.pl/typy-dnia-15-grudnia-wtorek/",
       "published": "",
       "selections": []
     },

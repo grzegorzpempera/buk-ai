@@ -1,110 +1,14 @@
 {
   "source": "Live Tennis API",
   "status": "ok",
-  "generated_at": "2026-12-24T12:22:45.266897+00:00",
+  "generated_at": "2026-12-25T12:08:21.930120+00:00",
   "events": [
     {
-      "id": "tennis-live-58222",
-      "sport": "Tenis",
-      "league": "M15 Monastir 45",
-      "event": "R. Jones — S. Zick",
-      "time": "2026-12-24T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58223",
-      "sport": "Tenis",
-      "league": "M15 Monastir 45",
-      "event": "A. Omarkhanov — R. Dugardin",
-      "time": "2026-12-24T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58239",
-      "sport": "Tenis",
-      "league": "W15 Monastir 37",
-      "event": "S. Dal — G. Ivanovic",
-      "time": "2026-12-24T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58240",
-      "sport": "Tenis",
-      "league": "W15 Monastir 37",
-      "event": "A. Iancu — A. Kumru",
-      "time": "2026-12-24T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58241",
-      "sport": "Tenis",
-      "league": "W15 Monastir 37",
-      "event": "M. RuoXi — Y. Chen",
-      "time": "2026-12-24T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58242",
-      "sport": "Tenis",
-      "league": "W15 Monastir 37",
-      "event": "S. Sakellaridi — A. Banks",
-      "time": "2026-12-24T13:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58259",
-      "sport": "Tenis",
-      "league": "W15 Monastir 37",
-      "event": "Chen/ Ren — Brunet-Brady/ Gaillard",
-      "time": "2026-12-24T14:30:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-58247",
-      "sport": "Tenis",
-      "league": "M15 Monastir 45",
-      "event": "Chen/ Zhang — Knani/ Omarkhanov",
-      "time": "2026-12-24T16:00:00+00:00",
-      "home_rate": null,
-      "away_rate": null,
-      "source": "Live Tennis API",
-      "source_url": "https://livetennisapi.com/",
-      "note": "Terminarz bez prognozy wyniku i kursu."
-    },
-    {
-      "id": "tennis-live-41813",
+      "id": "tennis-live-58307",
       "sport": "Tenis",
       "league": "Six Kings Slam",
-      "event": "A. Zverev — T. Fritz",
-      "time": "2026-12-27T17:00:00+00:00",
+      "event": "D. Medvedev — A. De Minaur",
+      "time": "2026-12-27T16:30:00+00:00",
       "home_rate": null,
       "away_rate": null,
       "source": "Live Tennis API",
@@ -122,17 +26,29 @@
       "source": "Live Tennis API",
       "source_url": "https://livetennisapi.com/",
       "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-41813",
+      "sport": "Tenis",
+      "league": "Six Kings Slam",
+      "event": "A. Zverev — T. Fritz",
+      "time": "2026-12-27T18:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
     }
   ],
-  "detail": "API: 91 rekordów; poprawne mecze: 10.",
+  "detail": "API: 55 rekordów; poprawne mecze: 3.",
   "diagnostics": {
     "key_configured": true,
-    "api_records": 91,
+    "api_records": 55,
     "rejected": {
-      "nie_nadchodzacy_status": 63,
-      "poza_zakresem_7_dni": 18
+      "nie_nadchodzacy_status": 35,
+      "poza_zakresem_7_dni": 17
     },
     "http_status": 200,
-    "meta_count": 91
+    "meta_count": 55
   }
 }
