@@ -1,13 +1,13 @@
 {
   "source": "Live Tennis API",
   "status": "ok",
-  "generated_at": "2026-12-25T12:08:21.930120+00:00",
+  "generated_at": "2026-12-26T11:37:58.718611+00:00",
   "events": [
     {
-      "id": "tennis-live-58307",
+      "id": "tennis-live-58324",
       "sport": "Tenis",
       "league": "Six Kings Slam",
-      "event": "D. Medvedev — A. De Minaur",
+      "event": "D. Medvedev — L. Musetti",
       "time": "2026-12-27T16:30:00+00:00",
       "home_rate": null,
       "away_rate": null,
@@ -16,11 +16,11 @@
       "note": "Terminarz bez prognozy wyniku i kursu."
     },
     {
-      "id": "tennis-live-41814",
+      "id": "tennis-live-58325",
       "sport": "Tenis",
       "league": "Six Kings Slam",
-      "event": "L. Tien — A. De Minaur",
-      "time": "2026-12-27T17:00:00+00:00",
+      "event": "A. Zverev — C. Ruud",
+      "time": "2026-12-27T18:00:00+00:00",
       "home_rate": null,
       "away_rate": null,
       "source": "Live Tennis API",
@@ -28,11 +28,215 @@
       "note": "Terminarz bez prognozy wyniku i kursu."
     },
     {
-      "id": "tennis-live-41813",
+      "id": "tennis-live-58321",
       "sport": "Tenis",
-      "league": "Six Kings Slam",
-      "event": "A. Zverev — T. Fritz",
-      "time": "2026-12-27T18:00:00+00:00",
+      "league": "United Cup Teams",
+      "event": "Croatia — Kazakhstan",
+      "time": "2027-01-01T02:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58310",
+      "sport": "Tenis",
+      "league": "ATP United Cup",
+      "event": "D. Prizmic — A. Shevchenko",
+      "time": "2027-01-01T02:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58312",
+      "sport": "Tenis",
+      "league": "WTA United Cup",
+      "event": "D. Vekic — Y. Putintseva",
+      "time": "2027-01-01T03:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58322",
+      "sport": "Tenis",
+      "league": "United Cup Teams",
+      "event": "Poland — Switzerland",
+      "time": "2027-01-01T09:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58313",
+      "sport": "Tenis",
+      "league": "WTA United Cup",
+      "event": "M. Chwalinska — B. Bencic",
+      "time": "2027-01-01T09:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58311",
+      "sport": "Tenis",
+      "league": "ATP United Cup",
+      "event": "H. Hurkacz — J. Kym",
+      "time": "2027-01-01T10:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58323",
+      "sport": "Tenis",
+      "league": "United Cup Teams",
+      "event": "France — Great Britain",
+      "time": "2027-01-01T23:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58314",
+      "sport": "Tenis",
+      "league": "WTA United Cup",
+      "event": "D. Parry — E. Raducanu",
+      "time": "2027-01-01T23:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58344",
+      "sport": "Tenis",
+      "league": "ATP United Cup",
+      "event": "A. Fils — A. Fery",
+      "time": "2027-01-02T01:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58349",
+      "sport": "Tenis",
+      "league": "WTA United Cup",
+      "event": "E. Cocciaretto — C. Tauson",
+      "time": "2027-01-02T02:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58352",
+      "sport": "Tenis",
+      "league": "United Cup Teams",
+      "event": "Italy — Denmark",
+      "time": "2027-01-02T02:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58345",
+      "sport": "Tenis",
+      "league": "ATP United Cup",
+      "event": "F. Cobolli — H. Rune",
+      "time": "2027-01-02T03:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58350",
+      "sport": "Tenis",
+      "league": "WTA United Cup",
+      "event": "L. Noskova — M. Sakkari",
+      "time": "2027-01-02T06:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58353",
+      "sport": "Tenis",
+      "league": "United Cup Teams",
+      "event": "Czech Republic — Greece",
+      "time": "2027-01-02T06:30:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58346",
+      "sport": "Tenis",
+      "league": "ATP United Cup",
+      "event": "J. Lehecka — S. Tsitsipas",
+      "time": "2027-01-02T08:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58351",
+      "sport": "Tenis",
+      "league": "WTA United Cup",
+      "event": "C. Gauff — Y. Putintseva",
+      "time": "2027-01-02T09:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58354",
+      "sport": "Tenis",
+      "league": "United Cup Teams",
+      "event": "USA — Kazakhstan",
+      "time": "2027-01-02T09:00:00+00:00",
+      "home_rate": null,
+      "away_rate": null,
+      "source": "Live Tennis API",
+      "source_url": "https://livetennisapi.com/",
+      "note": "Terminarz bez prognozy wyniku i kursu."
+    },
+    {
+      "id": "tennis-live-58347",
+      "sport": "Tenis",
+      "league": "ATP United Cup",
+      "event": "B. Shelton — A. Shevchenko",
+      "time": "2027-01-02T10:30:00+00:00",
       "home_rate": null,
       "away_rate": null,
       "source": "Live Tennis API",
@@ -40,15 +244,15 @@
       "note": "Terminarz bez prognozy wyniku i kursu."
     }
   ],
-  "detail": "API: 55 rekordów; poprawne mecze: 3.",
+  "detail": "API: 58 rekordów; poprawne mecze: 20.",
   "diagnostics": {
     "key_configured": true,
-    "api_records": 55,
+    "api_records": 58,
     "rejected": {
-      "nie_nadchodzacy_status": 35,
-      "poza_zakresem_7_dni": 17
+      "nie_nadchodzacy_status": 22,
+      "poza_zakresem_7_dni": 16
     },
     "http_status": 200,
-    "meta_count": 55
+    "meta_count": 58
   }
 }
