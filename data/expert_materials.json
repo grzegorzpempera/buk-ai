@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-28T14:10:27.430180+00:00",
+  "updated_at": "2026-12-29T13:28:55.837016+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 29 grudnia (wtorek)",
+      "url": "https://zawodtyper.pl/typy-dnia-29-grudnia-wtorek/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 28 grudnia (poniedziałek)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 19 grudnia (sobota)",
-      "url": "https://zawodtyper.pl/typy-dnia-19-grudnia-sobota/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -94,8 +94,8 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Lazio Rzym - AS Roma Typy Zakończono",
-      "url": "https://zawodtyper.pl/lazio-rzym-as-roma-typy/",
+      "title": "Everton - Manchester City: typy, kursy, zapowiedź (29.12.2026) Zakończono",
+      "url": "https://zawodtyper.pl/everton-manchester-city-typy-kursy-zapowiedz-29-12-2026/",
       "published": ""
     }
   ],
