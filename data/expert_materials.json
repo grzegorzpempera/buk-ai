@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-29T13:28:55.837016+00:00",
+  "updated_at": "2026-12-30T12:47:35.646934+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 30 grudnia (środa)",
+      "url": "https://zawodtyper.pl/typy-dnia-30-grudnia-sroda/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 29 grudnia (wtorek)",
@@ -66,13 +73,6 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 20 grudnia (niedziela)",
-      "url": "https://zawodtyper.pl/typy-dnia-20-grudnia-niedziela/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
@@ -81,21 +81,21 @@
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Arsenal - Manchester United Typy Zakończono",
-      "url": "https://zawodtyper.pl/arsenal-manchester-united-typy-3/",
+      "title": "Ipswich Town - Chelsea: typy, kursy, zapowiedź (30.12.2026) Zakończono",
+      "url": "https://zawodtyper.pl/ipswich-town-chelsea-typy-kursy-zapowiedz-30-12-2026/",
       "published": "",
       "selections": []
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "FC Barcelona - Real Sociedad Typy Zakończono",
-      "url": "https://zawodtyper.pl/fc-barcelona-real-sociedad-typy-5/",
+      "title": "Aston Villa - Liverpool: typy, kursy, zapowiedź (30.12.2026) Zakończono",
+      "url": "https://zawodtyper.pl/aston-villa-liverpool-typy-kursy-zapowiedz-30-12-2026/",
       "published": ""
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "title": "Everton - Manchester City: typy, kursy, zapowiedź (29.12.2026) Zakończono",
-      "url": "https://zawodtyper.pl/everton-manchester-city-typy-kursy-zapowiedz-29-12-2026/",
+      "title": "Manchester United - Sunderland: typy, kursy, zapowiedź (30.12.2026) Zakończono",
+      "url": "https://zawodtyper.pl/manchester-united-sunderland-typy-kursy-zapowiedz-30-12-2026/",
       "published": ""
     }
   ],
