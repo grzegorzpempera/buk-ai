@@ -1,7 +1,14 @@
 {
-  "updated_at": "2027-01-01T13:36:57.933118+00:00",
+  "updated_at": "2027-01-02T12:10:17.285831+00:00",
   "note": "Zawód Typer: jawnie oznaczone fragmenty, niezweryfikowane statystycznie",
   "items": [
+    {
+      "source": "Zawód Typer — Typy Dnia",
+      "title": "Typy Dnia - 2 stycznia (sobota)",
+      "url": "https://zawodtyper.pl/typy-dnia-2-stycznia-sobota/",
+      "published": "",
+      "selections": []
+    },
     {
       "source": "Zawód Typer — Typy Dnia",
       "title": "Typy Dnia - 1 stycznia (piątek)",
@@ -59,25 +66,20 @@
       "selections": []
     },
     {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 24 grudnia (czwartek)",
-      "url": "https://zawodtyper.pl/typy-dnia-24-grudnia-czwartek/",
-      "published": "",
-      "selections": []
-    },
-    {
-      "source": "Zawód Typer — Typy Dnia",
-      "title": "Typy Dnia - 23 grudnia (środa)",
-      "url": "https://zawodtyper.pl/typy-dnia-23-grudnia-sroda/",
-      "published": "",
-      "selections": []
-    },
-    {
       "source": "Zawód Typer — Typy redaktorów",
       "title": "Typy Dnia - największa społeczność Typerów w Polsce",
       "url": "https://zawodtyper.pl/typy-dnia/",
       "published": "",
       "selections": []
+    },
+    {
+      "source": "Zawód Typer — Typy redaktorów",
+      "title": "Espanyol - FC Barcelona Typy Dziś 21:00",
+      "url": "https://zawodtyper.pl/espanyol-fc-barcelona-typy-3/",
+      "published": "",
+      "selections": [
+        "Obie drużyny strzelą gola z kursem 1.69 na Lebull"
+      ]
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
@@ -91,22 +93,16 @@
       "title": "Aston Villa - Liverpool: typy, kursy, zapowiedź (30.12.2026) Zakończono",
       "url": "https://zawodtyper.pl/aston-villa-liverpool-typy-kursy-zapowiedz-30-12-2026/",
       "published": ""
-    },
-    {
-      "source": "Zawód Typer — Typy redaktorów",
-      "title": "Manchester United - Sunderland: typy, kursy, zapowiedź (30.12.2026) Zakończono",
-      "url": "https://zawodtyper.pl/manchester-united-sunderland-typy-kursy-zapowiedz-30-12-2026/",
-      "published": ""
     }
   ],
   "diagnostics": [
     {
       "source": "Zawód Typer — Typy Dnia",
-      "status": "Pobrano stronę; znaleziono 20 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 18 odnośników do materiałów"
     },
     {
       "source": "Zawód Typer — Typy redaktorów",
-      "status": "Pobrano stronę; znaleziono 7 odnośników do materiałów"
+      "status": "Pobrano stronę; znaleziono 6 odnośników do materiałów"
     }
   ]
 }
